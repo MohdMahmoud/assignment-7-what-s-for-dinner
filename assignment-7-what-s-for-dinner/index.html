@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What's For Dinner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="CSS/design.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon"><i class="fa-solid fa-utensils"></i></div>
+      <div>
+        <h1>What's For Dinner</h1>
+        <p>Your daily meal inspiration</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="recipe-card">
+      <section class="image-panel">
+        <img id="mealImage" src="" alt="">
+        <div class="rating"><i class="fa-solid fa-star"></i><strong id="rating">4.9</strong><span id="reviews">(512 reviews)</span></div>
+        <div class="quick-facts">
+          <div class="fact">
+            <i class="fact-clock fa-solid fa-clock"></i>
+            <div><span>Prep Time</span><strong id="prepTime"></strong></div>
+          </div>
+          <div class="fact">
+            <i class="fact-fire fa-solid fa-fire-burner"></i>
+            <div><span>Cook Time</span><strong id="cookTime"></strong></div>
+          </div>
+          <div class="fact">
+            <i class="fact-users fa-solid fa-users"></i>
+            <div><span>Servings</span><strong id="servings"></strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="details-panel">
+        <div class="title-row">
+          <div>
+            <div class="badges">
+              <span class="level" id="level"></span>
+              <span class="category" id="category"></span>
+            </div>
+            <h2 id="mealName"></h2>
+            <p class="description" id="description"></p>
+          </div>
+          <div class="actions">
+            <button class="icon-btn" aria-label="Save recipe"><i class="fa-solid fa-bookmark"></i></button>
+            <button class="icon-btn" aria-label="Share recipe"><i class="fa-solid fa-share-nodes"></i></button>
+          </div>
+        </div>
+
+        <div class="time-warning" id="timeWarning">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <div><strong>Extended Preparation Time</strong><span>This recipe requires more than 45 minutes to prepare. Plan accordingly!</span></div>
+        </div>
+
+        <nav class="tabs" aria-label="Recipe sections">
+          <button class="tab active" data-tab="ingredients"><i class="fa-solid fa-list"></i><span>Ingredients</span></button>
+          <button class="tab" data-tab="instructions"><i class="fa-solid fa-book-open"></i><span>Instructions</span></button>
+          <button class="tab" data-tab="nutrition"><i class="fa-solid fa-chart-pie"></i><span>Nutrition</span></button>
+          <button class="tab" data-tab="tips"><i class="fa-solid fa-lightbulb"></i><span>Chef's Tips</span></button>
+        </nav>
+
+        <div class="tab-content" id="tabContent"></div>
+        <button class="random-btn" id="randomBtn"><i class="fa-solid fa-arrows-rotate"></i> Try Another Recipe</button>
+      </section>
+    </article>
+  </main>
+
+  <script src="Js/main.js"></script>
+</body>
+</html>
